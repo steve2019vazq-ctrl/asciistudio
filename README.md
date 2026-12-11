@@ -1,4 +1,4 @@
-# asciistudio
+# OALGO (Open ASCII Launcher & Graphics Operator)
 ## Copyright
 
 Copyright © 2026 Henry Lawson. All Rights Reserved.
